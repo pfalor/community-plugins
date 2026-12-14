@@ -1,5 +1,12 @@
 # @backstage-community/plugin-analytics-provider-segment
 
+## 2.2.1
+
+### Patch Changes
+
+- a4c412a: Updated dependency `@testing-library/user-event` to `14.6.15`.
+- 6c7ebf0: Updated dependency `@types/react` to `18.3.32`.
+
 ## 2.2.0
 
 ### Minor Changes
