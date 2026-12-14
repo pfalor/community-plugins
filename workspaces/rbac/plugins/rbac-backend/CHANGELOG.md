@@ -1,5 +1,11 @@
 # @backstage-community/plugin-rbac-backend
 
+## 8.4.1
+
+### Patch Changes
+
+- 0c897c3: Updated dependency `qs` to `6.17.2`.
+
 ## 8.4.0
 
 ### Minor Changes
