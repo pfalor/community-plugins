@@ -1,5 +1,11 @@
 # @backstage-community/plugin-argocd
 
+## 3.2.2
+
+### Patch Changes
+
+- 368907e: Updated dependency `@playwright/test` to `1.66.0`.
+
 ## 3.2.1
 
 ### Patch Changes
